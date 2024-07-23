@@ -1,5 +1,6 @@
 # DAY 1
 # WIRE SHARK
+## Wireshark is a widely used, open source network analyzer that can capture and display real-time details of network traffic. It is particularly useful for troubleshooting network issues, analyzing network protocols and ensuring network security. Networks must be monitored to ensure smooth operations and security.
 ### go into ethO
 ### it captures packets within the same network
 
