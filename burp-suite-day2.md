@@ -1,3 +1,7 @@
+download a payload from github.
+open terminal. Then use command gitclone followed by the payload link copied from the github 
+
+
 open burp suite
 
 ![image](https://github.com/user-attachments/assets/53f48f23-e628-46a9-8186-e50eefd5dda8)
@@ -32,4 +36,5 @@ now give login. you'll get those username and password that you have entered
 
 
 ![image](https://github.com/user-attachments/assets/76bbec8a-e284-46c4-b3e9-68b4f7eb988a)
+add specific parameters $ to it. then load the payload in it
 
