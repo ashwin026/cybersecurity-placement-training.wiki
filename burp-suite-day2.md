@@ -1,3 +1,6 @@
+By sitting between the user's browser and the web application, Burp Suite acts as a proxy server. This setup allows the software to intercept and inspect the user's HTTP requests and the application's responses, streamlining the process of manipulating and interpreting data sent and received
+
+
 download a payload from github.
 open terminal. Then use command gitclone followed by the payload link copied from the github 
 
